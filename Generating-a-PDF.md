@@ -1,15 +1,37 @@
-## Prerequisites
 
-Generically:
+If you have all the prerequisites in place, you can build a PDF with `sh makepdf.sh`.
 
-- the Julia language
+The shell script works by first creating a single composite markdown file from the all the website documents, then using pandoc to generate a pdf.
+
+The prerequisites are:
+
+- julia
 - pandoc
-- a TeX engine.  For this example, we use tectonic
-- a TeX template. For this example, we use eisvogel.
-    - install `eisvogel.latex` in `$HOME/.pandoc/templates`
+- tectonic
+- the Eisvogel LaTex template
 
-## Make a PDF
 
-1. Generate a composite markdown for the whole text: `julia composite.jl`
-2. Latex doesn't like backticks in literal text.  Globally replace them (e.g., with `*` to emphasize terms and phrases rather than quote like code, or with nothing to have those sections in normal font).
-3. `pandoc composite.md -o hellenike.pdf --from markdown --template eisvogel --pdf-engine=tectonic --table-of-contents --number-sections --pdf-engine=tectonic`
+You can also separately create a composite and generate a pdf if you want to customize the result.
+
+### Generating a composite markdown file
+
+Requirements: julia
+
+Use the `composite.jl` script to generate a composite markdown file like this:
+
+    julia composite.jl
+
+If you want to include optional settings for pandoc to use when building the PDF, you include an additional optional parameter naming a YAML settings file, like this:
+
+    julia composite.jl pdf/settings.yaml
+
+See the `pdf/settings.yaml` for an example.
+
+
+### Using pandoc to generate a PDF from the composite
+
+Requirements: pandoc, tectonic (or another LaTex engine you configure), the Eisvogel (or another LaTex template you configure)
+
+Example invocation of `pandoc`:
+
+    pandoc composite.md  --from markdown --template eisvogel --pdf-engine=tectonic --table-of-contents --number-sections --top-level-division=chapter -o pdf/hellenike.pdf  
