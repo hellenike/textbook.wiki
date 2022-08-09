@@ -9,7 +9,7 @@ Meeting times: section 10A: Wed. 6:00pm;  section 10B: Tues. 8:00 am.
 4. Sep. 20/21: orientation to WAM
 5. Sep. 27/28: in lieu of section meetings, visits to WAM in small groups
 6. Oct. 4/5:  questions and ideas from WAM visits
-7. Oct. 11/12: fall break
+7. Oct. 11/12: **fall break: no lab meeting**
 8. Oct. 18/19: 
 9. Oct. 24/26: 
 10. Nov. 1/2:
