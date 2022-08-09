@@ -3,7 +3,7 @@ Draft of possible topics for CBL labs in F22 to coordinate with textbook.
 Meeting times: section 10A: Wed. 6:00pm;  section 10B: Tues. 8:00 am.
 
 
-1. Aug. 30/31: no CBL lab
+1. Aug. 30/31: **no CBL lab**
 2. Sep. 6/7: orientation to course
 3. Sep. 13/14: experiential learning (led by CBL office)
 4. Sep. 20/21: orientation to WAM
@@ -15,7 +15,7 @@ Meeting times: section 10A: Wed. 6:00pm;  section 10B: Tues. 8:00 am.
 10. Nov. 1/2:
 11. Nov. 8/9:
 12. Nov. 15/16:
-13. Nov. 22/23: Thanksgiving break: no lab meeting
+13. Nov. 22/23: **Thanksgiving break: no lab meeting**
 14. Nov. 29/30:
 15. Dec. 6/7: 
 
