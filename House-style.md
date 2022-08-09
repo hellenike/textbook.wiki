@@ -2,7 +2,7 @@
 
 ### Organization in sections
 
-- text content of individual pages should start with a second-level heading (in markdown, `##`); the top level heading is drawn from the YAML metadata's `title` definition
+- text content of individual pages should start with a second-level heading (in markdown, `##`), since the top-level heading is automatically drawn from the metadata's `title` definition
 
 ### Punctuation
 
