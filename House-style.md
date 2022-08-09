@@ -1,5 +1,8 @@
 ## Conventions of language and formatting for the textbook's markdown source
 
+### Organization in sections
+
+- text content of individual pages should start with a second-level heading (in markdown, `##`); the top level heading is drawn from the YAML metadata's `title` definition
 
 ### Punctuation
 
