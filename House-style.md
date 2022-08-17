@@ -12,4 +12,5 @@
 
 ### Highlighting
 
-- first introduction of technical terms: **strong emphasis**
+- first introduction of technical terms: **strong emphasis**. 
+- "word as word": *emphasis*.  Example: "The first person (*I* or *we* in English) subject includes the speaker."
